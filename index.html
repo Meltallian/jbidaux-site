@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jérémie Bidaux — Ingénieur Logiciel Backend &amp; Recherche | jbidaux.ch</title>
+  <meta name="description" content="Jérémie Bidaux, Ingénieur Logiciel Backend &amp; Recherche (Python, FastAPI, Django, Java, Linux) à Renens VD, Suisse." />
+  <link rel="canonical" href="https://jbidaux.ch/" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:title" content="Jérémie Bidaux — Backend &amp; Research Software Engineer" />
+  <meta property="og:description" content="Python, Java &amp; Linux Infrastructure · Renens VD, Switzerland" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jbidaux.ch/" />
+  <meta property="og:image" content="https://jbidaux.ch/assets/profil.jpg" />
+
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main id="app" class="sheet">
+    <!-- Progressive-enhancement static French snapshot (hydrated cleanly by app.js) -->
+    <header class="sbb-topbar">
+      <div class="sbb-route mono">
+        <span class="sbb-ch-badge">+CH</span>
+        <span>RENENS VD  →  VAUD / GENÈVE</span>
+      </div>
+      <div class="sbb-topbar-right">
+        <div class="sbb-clock mono">
+          CET/CEST <span id="zurichClock" class="sbb-clock-val">12:00:00</span>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="fr" class="lang-btn mono is-active">FR</button>
+          <button type="button" data-lang="en" class="lang-btn mono">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="masthead">
+      <div class="masthead-main">
+        <div>
+          <div class="origin-line mono">Renens VD · Nationalité suisse · Disponible immédiatement</div>
+          <h1 class="hero-name">Jérémie<br />Bidaux</h1>
+        </div>
+        <div class="hero-split">
+          <div class="hero-role-wrap">
+            <div class="role-title">Ingénieur Logiciel Backend &amp; Recherche</div>
+            <div class="role-sub mono">Python · Java · Infrastructure Linux</div>
+          </div>
+          <p class="statement">Biologiste de formation (MSc UNIL) et formé aux systèmes Unix à 42 Lausanne. Je remplace des flux manuels fragiles par des API REST reproductibles, je fiabilise des services Java en production et je déploie sous Linux en conteneurs.</p>
+        </div>
+      </div>
+      <aside class="masthead-rail">
+        <div class="portrait-wrap">
+          <img id="portraitImg" src="/assets/profil.jpg" alt="Jérémie Bidaux" class="portrait-img" />
+          <div id="portraitFallback" class="portrait-fallback mono" hidden>JB</div>
+        </div>
+        <div class="contact-box mono">
+          <a href="mailto:jeremie.bidaux@gmail.com" class="contact-email">jeremie.bidaux@gmail.com</a>
+          <div class="contact-links">
+            <a href="https://github.com/Meltallian" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://linkedin.com/in/jérémie-bidaux" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <h2 class="sec-band mono">01 // EXPÉRIENCES RÉMUNÉRÉES</h2>
+    <div class="tt-head mono" aria-hidden="true">
+      <div class="col-2">PÉRIODE</div>
+      <div class="col-1">VOIE</div>
+      <div class="col-5">MANDAT &amp; INSTITUTION</div>
+      <div class="col-3">SYSTÈME / STACK</div>
+      <div class="col-1 col-right">DOSSIER</div>
+    </div>
+    <div class="tt-list">
+      <article class="tt-row">
+        <div class="row-toggle">
+          <div class="col-2 tt-period mono">2026.02–08</div>
+          <div class="col-1"><span class="track-badge mono">PY-API</span></div>
+          <div class="col-5"><span class="tt-org">Université de Lausanne (UNIL)</span><span class="tt-sep"> — </span><span class="tt-title">σ-Bridge — API Manuscrits &amp; Pipeline NLP</span></div>
+          <div class="col-3 tt-runtime mono">FastAPI · Stanza · Podman/Quadlet · Rocky</div>
+          <div class="col-1 col-right tt-action mono">FERMER ▲</div>
+        </div>
+        <div class="tt-detail">
+          <div class="tt-detail-spacer"></div>
+          <div class="tt-detail-body">
+            <p class="tt-summary">Remplacement d'un flux sur fichiers locaux en place depuis 7 ans par une API REST FastAPI &amp; SQLModel reliant DTS, CollateX et Stemmarest. Déploiement rootless sur Rocky Linux (Podman, Quadlet, systemd).</p>
+            <p class="tt-tradeoff mono">Benchmark entre LLM locaux (Ollama) et NLP classique (Stanza/CLTK) : choix du déterminisme et de la reproductibilité scientifique.</p>
+            <pre class="tt-diagram mono">[DTS TEI-XML] ──▶ [FastAPI + SQLModel] ──▶ [Stanza / CLTK NLP] ──▶ [CollateX] ──▶ [Stemmarest]
+                                                               └─ Rocky Linux · rootless Podman + Quadlet + systemd</pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="tt-row">
+        <div class="row-toggle">
+          <div class="col-2 tt-period mono">2025.06–12</div>
+          <div class="col-1"><span class="track-badge mono">JAVA</span></div>
+          <div class="col-5"><span class="tt-org">Groupe Mutuel</span><span class="tt-sep"> — </span><span class="tt-title">Services Java d'Entreprise (Facturation)</span></div>
+          <div class="col-3 tt-runtime mono">Java · Maven · Jenkins · SonarQube</div>
+          <div class="col-1 col-right tt-action mono">DÉTAILS ▼</div>
+        </div>
+      </article>
+
+      <article class="tt-row">
+        <div class="row-toggle">
+          <div class="col-2 tt-period mono">2025.03–*</div>
+          <div class="col-1"><span class="track-badge mono">DJANGO</span></div>
+          <div class="col-5"><span class="tt-org">Indépendant (Vaud)</span><span class="tt-sep"> — </span><span class="tt-title">Plateforme Web de Commandes &amp; Logistique</span></div>
+          <div class="col-3 tt-runtime mono">Django · SQLite · Docker · Synology</div>
+          <div class="col-1 col-right tt-action mono">DÉTAILS ▼</div>
+        </div>
+      </article>
+    </div>
+
+    <h2 class="sec-band sec-band--top mono">02 // SERVICES AUTOMATISÉS EN PRODUCTION (UBUNTU · SYSTEMD · CLOUDFLARE)</h2>
+    <div class="utils-grid">
+      <article class="util-card">
+        <div>
+          <div class="util-meta mono"><span class="util-badge">FASTAPI</span><span class="util-period">2026.12</span></div>
+          <h3 class="util-name mono">cover-letter-studio</h3>
+          <div class="util-runtime mono">Cloudflare Access · Claude CLI · LibreOffice</div>
+          <p class="util-desc">Génère des lettres de motivation FR/EN sobres depuis une URL ou annonce (.docx + .pdf). Protection SSRF, enrichissement entreprise, Claude CLI sans outils (15 pytest).</p>
+        </div>
+        <div class="util-foot mono"><a href="https://github.com/Meltallian/cover-letter-studio" target="_blank" rel="noopener noreferrer" class="util-link">github.com/Meltallian/cover-letter-studio ↗</a></div>
+      </article>
+
+      <article class="util-card">
+        <div>
+          <div class="util-meta mono"><span class="util-badge">SCRAPE</span><span class="util-period">2026.12</span></div>
+          <h3 class="util-name mono">job_radar</h3>
+          <div class="util-runtime mono">14 Sources · API CFF · SQLite WAL</div>
+          <p class="util-desc">Agrège 13 portails VD/GE directs + alertes IMAP, filtre par trajet CFF depuis Renens, déduplique entre sources et exporte le CSV ORP (20 pytest).</p>
+        </div>
+        <div class="util-foot mono"><a href="https://github.com/Meltallian/job_radar" target="_blank" rel="noopener noreferrer" class="util-link">github.com/Meltallian/job_radar ↗</a></div>
+      </article>
+
+      <article class="util-card">
+        <div>
+          <div class="util-meta mono"><span class="util-badge">BOT</span><span class="util-period">2026.12</span></div>
+          <h3 class="util-name mono">vaud-rental-radar</h3>
+          <div class="util-runtime mono">httpx · IMAP SendGrid · Telegram</div>
+          <p class="util-desc">Scanner locatif toutes les 15 min pour l'Ouest lausannois avec filtrage déterministe des baux/charges et brouillons Telegram en 1 clic (42 pytest).</p>
+        </div>
+        <div class="util-foot mono"><a href="https://github.com/Meltallian/vaud-rental-radar" target="_blank" rel="noopener noreferrer" class="util-link">github.com/Meltallian/vaud-rental-radar ↗</a></div>
+      </article>
+    </div>
+
+    <h2 class="sec-band sec-band--top mono">03 // SOCLE SYSTÈME &amp; FORMATION SCIENTIFIQUE</h2>
+    <section class="bottom-split">
+      <div class="edu-col">
+        <div class="edu-item">
+          <div class="edu-top"><span class="edu-title">42 Lausanne — Systèmes &amp; Algorithmes</span><span class="edu-period mono">2023 – 2025</span></div>
+          <p class="edu-desc">Minishell (gestion de processus Unix en C), Webserv (serveur HTTP/1.1 RFC 7230 en C++), Transcendance (Django/JS).</p>
+        </div>
+        <div class="edu-item">
+          <div class="edu-top"><span class="edu-title">UNIL — MSc Biologie (BEE) &amp; BSc</span><span class="edu-period mono">2013 – 2019</span></div>
+          <p class="edu-desc">Behaviour, Economics &amp; Evolution. Analyse quantitative et statistiques sous R, rigueur expérimentale et passerelle entre chercheurs et informatique.</p>
+        </div>
+      </div>
+      <div class="stack-col">
+        <div class="stack-heading mono">INVENTAIRE TECHNIQUE</div>
+        <div class="stack-list">
+          <div class="stack-row"><div class="stack-key mono">LANGAGES</div><div class="stack-val">Python, Java, C, C++, SQL, Bash, R</div></div>
+          <div class="stack-row"><div class="stack-key mono">BACKEND</div><div class="stack-val">FastAPI, Django, Spring Boot, Pydantic, SQLModel, Alembic</div></div>
+          <div class="stack-row"><div class="stack-key mono">INFRA &amp; OPS</div><div class="stack-val">Rocky Linux, Podman/Quadlet, Docker, systemd, Cloudflare</div></div>
+          <div class="stack-row"><div class="stack-key mono">QUALITÉ</div><div class="stack-val">pytest, respx, Jenkins, Maven, SonarQube, Git</div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-foot mono">
+      <span>jbidaux.ch · Renens VD (CH)</span>
+      <span>Zero-dependency static site</span>
+    </footer>
+  </main>
+</body>
+</html>
