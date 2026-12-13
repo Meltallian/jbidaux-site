@@ -375,8 +375,20 @@
                           <p class="tt-tradeoff mono">${esc(j.tradeoff)}</p>
                           ${
                             j.diagram
-                              ? `<pre class="tt-diagram mono">[DTS TEI-XML] ──▶ [FastAPI + SQLModel] ──▶ [Stanza / CLTK NLP] ──▶ [CollateX] ──▶ [Stemmarest]
-                      └─ Rocky Linux · rootless Podman + Quadlet + systemd</pre>`
+                              ? `<div class="tt-diagram mono" aria-label="Architecture pipeline">
+                                  <div class="tt-pipe">
+                                    <span class="tt-node">[DTS TEI-XML]</span>
+                                    <span class="tt-arrow" aria-hidden="true"></span>
+                                    <span class="tt-node">[FastAPI + SQLModel]</span>
+                                    <span class="tt-arrow" aria-hidden="true"></span>
+                                    <span class="tt-node">[Stanza / CLTK NLP]</span>
+                                    <span class="tt-arrow" aria-hidden="true"></span>
+                                    <span class="tt-node">[CollateX]</span>
+                                    <span class="tt-arrow" aria-hidden="true"></span>
+                                    <span class="tt-node">[Stemmarest]</span>
+                                  </div>
+                                  <div class="tt-pipe-infra">└─ Rocky Linux · rootless Podman + Quadlet + systemd</div>
+                                </div>`
                               : ""
                           }
                         </div>

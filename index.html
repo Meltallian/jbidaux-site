@@ -14,8 +14,8 @@
   <meta property="og:url" content="https://jbidaux.ch/" />
   <meta property="og:image" content="https://jbidaux.ch/assets/profil.jpg" />
 
-  <link rel="stylesheet" href="/styles.css?v=2" />
-  <script src="/app.js?v=2" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=3" />
+  <script src="/app.js?v=3" defer></script>
 </head>
 <body>
   <main id="app" class="sheet">
@@ -87,8 +87,20 @@
           <div class="tt-detail-body">
             <p class="tt-summary">Remplacement d'un flux sur fichiers locaux en place depuis 7 ans par une API REST FastAPI &amp; SQLModel reliant DTS, CollateX et Stemmarest. Déploiement rootless sur Rocky Linux (Podman, Quadlet, systemd).</p>
             <p class="tt-tradeoff mono">Benchmark entre LLM locaux (Ollama) et NLP classique (Stanza/CLTK) : choix du déterminisme et de la reproductibilité scientifique.</p>
-            <pre class="tt-diagram mono">[DTS TEI-XML] ──▶ [FastAPI + SQLModel] ──▶ [Stanza / CLTK NLP] ──▶ [CollateX] ──▶ [Stemmarest]
-                      └─ Rocky Linux · rootless Podman + Quadlet + systemd</pre>
+            <div class="tt-diagram mono" aria-label="Architecture pipeline">
+              <div class="tt-pipe">
+                <span class="tt-node">[DTS TEI-XML]</span>
+                <span class="tt-arrow" aria-hidden="true"></span>
+                <span class="tt-node">[FastAPI + SQLModel]</span>
+                <span class="tt-arrow" aria-hidden="true"></span>
+                <span class="tt-node">[Stanza / CLTK NLP]</span>
+                <span class="tt-arrow" aria-hidden="true"></span>
+                <span class="tt-node">[CollateX]</span>
+                <span class="tt-arrow" aria-hidden="true"></span>
+                <span class="tt-node">[Stemmarest]</span>
+              </div>
+              <div class="tt-pipe-infra">└─ Rocky Linux · rootless Podman + Quadlet + systemd</div>
+            </div>
           </div>
         </div>
       </article>

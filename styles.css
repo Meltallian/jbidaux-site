@@ -364,7 +364,7 @@ a {
   background-color: var(--bg-detail);
   border-top: 1px solid var(--border-hairline);
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 }
 
@@ -373,6 +373,7 @@ a {
 }
 
 .tt-detail-body {
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
@@ -399,8 +400,33 @@ a {
   background-color: var(--ink);
   color: #f5f5f5;
   font-size: 0.75rem;
-  overflow-x: auto;
-  line-height: 1.35;
+  line-height: 1.45;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.tt-pipe {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+}
+
+.tt-node {
+  display: inline-block;
+}
+
+.tt-arrow::before {
+  content: "↓";
+  color: var(--sbb-red);
+  padding-left: 0.75rem;
+}
+
+.tt-pipe-infra {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #333333;
+  color: #d4d4d4;
 }
 
 /* Section 02: Utilities 3-col grid */
@@ -666,6 +692,26 @@ a {
 
   .tt-detail-body {
     grid-column: span 9 / span 9;
+  }
+
+  .tt-pipe {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .tt-arrow::before {
+    content: "──▶";
+    color: #a3a3a3;
+    padding-left: 0;
+  }
+
+  .tt-pipe-infra {
+    margin-top: 0.45rem;
+    padding-top: 0;
+    border-top: 0;
+    padding-left: 1rem;
   }
 
   .utils-grid {
