@@ -9,7 +9,7 @@
       sub: "Python · Java · Linux Infrastructure",
       origin: "Renens VD · Swiss National · Available immediately",
       statement:
-        "Trained in quantitative biology (MSc UNIL) and Unix systems programming (42 Lausanne). I replace fragile manual workflows with reproducible REST APIs, debug production Java services, and ship containerized backends on Linux.",
+        "Trained in quantitative biology (MSc UNIL) and Unix systems programming (42 Lausanne). I replace fragile manual workflows with reproducible REST APIs, debug production Java services, integrate LLM/NLP tooling with strict guardrails, and ship containerized backends on Linux.",
       secExperience: "PAID EXPERIENCE",
       sbb: {
         station: "RENENS VD  →  VAUD / GENEVA",
@@ -114,6 +114,7 @@
       stackCols: [
         ["LANGUAGES", "Python, Java, C, C++, SQL, Bash, R"],
         ["BACKEND", "FastAPI, Django, Spring Boot, Pydantic, SQLModel, Alembic"],
+        ["AI & NLP", "LLM evaluation (Ollama, Claude), deterministic NLP (Stanza, CLTK), sandboxed prompt pipelines"],
         ["INFRA & OPS", "Rocky Linux, Podman/Quadlet, Docker, systemd, Cloudflare"],
         ["QUALITY", "pytest, respx, Jenkins, Maven, SonarQube, Git"]
       ]
@@ -125,7 +126,7 @@
       sub: "Python · Java · Infrastructure Linux",
       origin: "Renens VD · Nationalité suisse · Disponible immédiatement",
       statement:
-        "Biologiste de formation (MSc UNIL) et formé aux systèmes Unix à 42 Lausanne. Je remplace des flux manuels fragiles par des API REST reproductibles, je fiabilise des services Java en production et je déploie sous Linux en conteneurs.",
+        "Biologiste de formation (MSc UNIL) et formé aux systèmes Unix à 42 Lausanne. Je remplace des flux manuels fragiles par des API REST reproductibles, je fiabilise des services Java en production, j'intègre des outils LLM/NLP sous contraintes strictes et je déploie sous Linux en conteneurs.",
       secExperience: "EXPÉRIENCES RÉMUNÉRÉES",
       sbb: {
         station: "RENENS VD  →  VAUD / GENÈVE",
@@ -230,6 +231,7 @@
       stackCols: [
         ["LANGAGES", "Python, Java, C, C++, SQL, Bash, R"],
         ["BACKEND", "FastAPI, Django, Spring Boot, Pydantic, SQLModel, Alembic"],
+        ["IA & NLP", "Évaluation LLM (Ollama, Claude), NLP déterministe (Stanza, CLTK), pipelines IA isolés"],
         ["INFRA & OPS", "Rocky Linux, Podman/Quadlet, Docker, systemd, Cloudflare"],
         ["QUALITÉ", "pytest, respx, Jenkins, Maven, SonarQube, Git"]
       ]
@@ -374,7 +376,7 @@
                           ${
                             j.diagram
                               ? `<pre class="tt-diagram mono">[DTS TEI-XML] ──▶ [FastAPI + SQLModel] ──▶ [Stanza / CLTK NLP] ──▶ [CollateX] ──▶ [Stemmarest]
-                                                                                     └─ Rocky Linux · rootless Podman + Quadlet + systemd</pre>`
+                      └─ Rocky Linux · rootless Podman + Quadlet + systemd</pre>`
                               : ""
                           }
                         </div>

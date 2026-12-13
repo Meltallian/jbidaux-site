@@ -203,8 +203,10 @@ a {
 }
 
 .portrait-wrap {
+  flex: 1;
   padding: 1.25rem;
   display: flex;
+  align-items: center;
   justify-content: center;
 }
 
@@ -218,6 +220,7 @@ a {
 .portrait-img {
   display: block;
   object-fit: cover;
+  object-position: center 20%;
   filter: grayscale(100%);
   transition: filter 300ms ease;
 }
@@ -605,10 +608,6 @@ a {
   .masthead-rail {
     grid-column: span 3 / span 3;
     border-top: 0;
-  }
-
-  .portrait-wrap {
-    justify-content: flex-end;
   }
 
   .tt-head {
