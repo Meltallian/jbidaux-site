@@ -203,6 +203,7 @@ a {
 }
 
 .portrait-wrap {
+  width: 100%;
   flex: 1;
   padding: 1.25rem;
   display: flex;
