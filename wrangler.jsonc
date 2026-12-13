@@ -2,6 +2,16 @@
   "name": "jbidaux-site",
   "compatibility_date": "2026-12-08",
   "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "jbidaux.ch",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.jbidaux.ch",
+      "custom_domain": true
+    }
+  ],
   "observability": {
     "enabled": true
   },
